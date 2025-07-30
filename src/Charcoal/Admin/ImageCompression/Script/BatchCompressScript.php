@@ -80,6 +80,6 @@ class BatchCompressScript extends AbstractScript
     {
         parent::setDependencies($container);
 
-        $this->imageCompressionService = $container['image-compression'];
+        $this->imageCompressionService = $container->get('image-compression');
     }
 }

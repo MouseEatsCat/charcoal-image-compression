@@ -23,8 +23,7 @@ class ImageCompressionModule extends AbstractModule implements ModuleInterface
         /** @var \Pimple\Container */
         $container = $this->app()->getContainer();
 
-        $imageCompressionServiceProvider = new ImageCompressionServiceProvider();
-        $container->register($imageCompressionServiceProvider);
+        (new ImageCompressionServiceProvider())->register($container);
 
         return $this;
     }

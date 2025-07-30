@@ -158,7 +158,7 @@ A container service is provided to access it.
 
 ```php
 // Fetch image conmpression from pimple container
-$this->imageCompressor = $container['image-compressor'];
+$this->imageCompressor = $container->get('image-compressor');
 
 // The compress method is used to compress a source file path to a target path.
 $this->imageCompressor->compress($source, $target)
