@@ -4,9 +4,9 @@ namespace Charcoal\Admin\ImageCompression\Script;
 
 use Charcoal\App\Script\AbstractScript;
 use Charcoal\ImageCompression\Service\ImageCompressionService;
-use Pimple\Container;
 use Psr\Http\Message\RequestInterface;
 use Psr\Http\Message\ResponseInterface;
+use Psr\Container\ContainerInterface;
 
 /**
  * CLI Script: Batch Compression
@@ -73,10 +73,10 @@ class BatchCompressScript extends AbstractScript
     }
 
     /**
-     * @param  Container $container A dependencies container instance.
+     * @param  ContainerInterface $container A dependencies container instance.
      * @return void
      */
-    protected function setDependencies(Container $container)
+    protected function setDependencies(ContainerInterface $container)
     {
         parent::setDependencies($container);
 

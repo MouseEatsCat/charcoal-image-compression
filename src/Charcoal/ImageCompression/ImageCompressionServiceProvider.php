@@ -7,7 +7,6 @@ use Charcoal\Factory\GenericFactory;
 use Charcoal\ImageCompression\Provider\ProviderInterface;
 use Charcoal\ImageCompression\Provider\Tinify\TinifyProvider;
 use Charcoal\ImageCompression\Service\ImageCompressionService;
-use Pimple\Container;
 use Psr\Container\ContainerInterface;
 
 /**

@@ -4,6 +4,7 @@ namespace Charcoal\ImageCompression;
 
 use Charcoal\App\Module\AbstractModule;
 use Charcoal\App\Module\ModuleInterface;
+use Psr\Container\ContainerInterface;
 
 /**
  * Charcoal Module: Image Compression
@@ -20,7 +21,7 @@ class ImageCompressionModule extends AbstractModule implements ModuleInterface
      */
     public function setup(): ImageCompressionModule
     {
-        /** @var \Pimple\Container */
+        /** @var ContainerInterface */
         $container = $this->app()->getContainer();
 
         (new ImageCompressionServiceProvider())->register($container);

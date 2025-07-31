@@ -61,7 +61,7 @@ class Registry extends AbstractModel implements RegistryInterface
      * @param  ?string $path Optional, the path of the file to check.
      * @throws RuntimeException When the database connection fails.
      */
-    public function isCompressed(string $path = null): bool
+    public function isCompressed(?string $path = null): bool
     {
         if ($path) {
             $this->fromFile($path);
