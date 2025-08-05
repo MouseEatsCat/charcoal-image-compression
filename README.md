@@ -32,7 +32,7 @@ composer require locomotivemtl/charcoal-image-compression
 #### PSR
 
 -   [**PSR-3**][psr-3]: Common interface for logging libraries. Fulfilled by Monolog.
--   [**PSR-11**][psr-11]: Common interface for dependency containers. Fulfilled by Pimple.
+-   [**PSR-11**][psr-11]: Common interface for dependency containers.
 
 
 
@@ -157,7 +157,7 @@ The compression module can also be used as a standalone module via the `ImageCom
 A container service is provided to access it.
 
 ```php
-// Fetch image conmpression from pimple container
+// Fetch image conmpression from DI container
 $this->imageCompressor = $container->get('image-compressor');
 
 // The compress method is used to compress a source file path to a target path.
