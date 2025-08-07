@@ -8,6 +8,7 @@ use Charcoal\ImageCompression\Provider\ProviderInterface;
 use Charcoal\ImageCompression\Provider\Tinify\TinifyProvider;
 use Charcoal\ImageCompression\Service\ImageCompressionService;
 use Psr\Container\ContainerInterface;
+use DI\Container;
 
 /**
  * Service Provider: Image Compression
@@ -15,6 +16,7 @@ use Psr\Container\ContainerInterface;
 class ImageCompressionServiceProvider
 {
     /**
+     * @param Container $container
      * @return void
      */
     public function register(ContainerInterface $container)
